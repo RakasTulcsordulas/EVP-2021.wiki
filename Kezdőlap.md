@@ -5,7 +5,7 @@
 <h2 align="center">A programról</h2>
 <h3>Előszó:</h3>
 <div>Egy <strong>soproni</strong> megrendelő olyan kéréssel fordult hozzánk, hogy a most nyilt <strong>mozijához</strong> egy informatikai infrastruktúrát szeretne készíttetni. Ennek a létesítménynek a fő célja az lenne, hogy sopronba is elhozza a legmodernebb filmvetítési technikákat ezáltal a nézőnek a lehető legjobb élményt nyújtsák.</div>
-<h3>Előszó:</h3>
+<h3>Amit a program kínál:</h3>
 <div>
    <ul>
       <li></li>
