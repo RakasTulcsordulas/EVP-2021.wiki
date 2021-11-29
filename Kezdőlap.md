@@ -51,3 +51,6 @@ A követelmények alapján egy mockupon látható a megrendelő elképzelése. <
 <!-- ------------------------------------------------------------------------------------------------------------------------   -->
 
 <h3>Linkek:</h3>
+<div>
+https://github.com/RakasTulcsordulas
+</div>
