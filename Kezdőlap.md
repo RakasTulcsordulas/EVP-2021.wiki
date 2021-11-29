@@ -1,3 +1,2 @@
-CinemApp
+# CinemApp
 
-![CinemAppLogo](https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/logo.png)
