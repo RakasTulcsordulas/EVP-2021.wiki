@@ -6,11 +6,14 @@
 - Weboldalról a linkeket meg ide is betenni azokat a linkeket, amik a weboldalon vannak.
 
 1. oldal:
-- Osztály diagrammok
+- Osztály(UML) diagrammok 
 
 2. oldal:
-- Kapcsolat diagram
+- Kapcsolat(Adatbázis) diagram
 - PHP myAdminből képeket a diagrammokról, hogy hogyan csatlakoznak stb...
 
 3. oldal:
 Javadoc
+4. oldal:
+pl. fogalás hogyan működik meg ilyenek.
+Bemutató videó vagy valami.
