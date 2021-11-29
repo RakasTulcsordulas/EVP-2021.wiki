@@ -20,3 +20,7 @@
 <div align="center">
   <img width="80%" height="80%" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/UI.jpg">
 </div>
+<div>
+<h3>Leírás:</h3>
+A követelmények alapján egy mockupon látható a megrendelő elképzelése. Két fő részre osztható a program UI szempontjából:
+</div>
