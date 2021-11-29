@@ -11,5 +11,6 @@
 2. oldal:
 - Kapcsolat diagram
 - PHP myAdminből képeket a diagrammokról, hogy hogyan csatlakoznak stb...
+
 3. oldal:
 Javadoc
