@@ -1,5 +1,5 @@
 # Welcome to the EVP-2021 wiki!
-Kezdőlap:
+0. Kezdőlap:
 - A projekt leírása. Pl.: Mit csinálhatunk lényegében a projektben. 
 - Képek
 - [formazas](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) 
