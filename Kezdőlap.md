@@ -40,9 +40,12 @@ A követelmények alapján egy mockupon látható a megrendelő elképzelése. <
       <li>Sima felhasználók (vásárlók) által látott felület</li>
       <li>Admin felület amit a megrendelő lát csak (belépés köteles)</li>
    </ul>
+<p>
 <strong>Első felületen</strong> bal oldalt látható a filmek a mai napon, időrendi sorrendben. Azonban a dátum választható a filmek felett található legördülő menü elemekből. A filmre kattintással jobb oldalt megnyílik a terem vizuálisan, ahol a felhasználó kijelölheti a lefoglalni kívánt ülőhelyeket, majd utána egy név megadásával rögzíti azt, ami elmentésre kerül az adatbázisban.
-
+</p>
+<p>
 <strong>A második felület</strong> az admin felület ami a belépés után válik láthatóvá (a foglalási felület eltűnik kilépésig). Itt is bal oldalt a filmeket láthatjuk cím alapján, amire kattintva szerkeszteni lehet minden attribútumát, vagy akár törölni is. Bal oldalt alul hozhatunk létre filmet vagy termet.
+</p>
 </div>
 
 <!-- ------------------------------------------------------------------------------------------------------------------------   -->
