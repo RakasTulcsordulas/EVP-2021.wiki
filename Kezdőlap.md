@@ -53,7 +53,7 @@ A követelmények alapján egy mockupon látható a megrendelő elképzelése. <
 <h3>Linkek:</h3>
 <div>
 <ul>
-   <li><a href="https://github.com/RakasTulcsordulas">RakásTúlcsordulás GitHub</a></li>
+   <li><a href="https://zsoltgombocz.web.elte.hu/EVP/">Weboldal</a></li>
    <li><a href="https://docs.google.com/document/d/1di8uI8UEztxH7dAJQUhqwGSRbmnLAspvJy_8Stlid9E/edit">Megrendelési jegyzőkönyv</a></li>
    <li><a href="https://docs.google.com/presentation/d/1EnTSt9BfDrkwBCFoFeUjZRmij6mEFXaZ/edit#slide=id.p1">Bemutató PPT</a></li>
    <li><a href="https://drive.google.com/file/d/1-KsExjVB1VPW_fG6Kqj7P36pAkqINDFn/view">Use Case Diagram</a></li>
