@@ -7,5 +7,5 @@ Kezdőlap:
 
 1. oldal:
 - Kapcsolat diagram
-
+- PHP myAdminből képeket a diagrammokról, hogy hogyan csatlakoznak stb...
 2. oldal:
