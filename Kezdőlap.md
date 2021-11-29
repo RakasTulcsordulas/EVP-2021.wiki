@@ -11,7 +11,7 @@
       <li>Egyszerű kezelhetőség</li>
       <li>Stabil és jól átlátható</li>
       <li>Filmek kezelése</li>
-      <li>Eladott jegyek és foglalt helyek kezelése</li>
+      <li>Jegyek és ülőhelyek kezelése</li>
       <li>Vásárlói felület</li>
       <li>Admin felület</li>
       <li></li>
