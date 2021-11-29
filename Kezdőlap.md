@@ -52,5 +52,6 @@ A követelmények alapján egy mockupon látható a megrendelő elképzelése. <
 
 <h3>Linkek:</h3>
 <div>
-https://github.com/RakasTulcsordulas
+<a href="RakasTulcsordulas">RakásTúlcsordulás GitHub</a>
+
 </div>
