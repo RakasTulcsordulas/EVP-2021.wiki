@@ -1,1 +1,1 @@
-asd
+![CinemAppLogo]([[git_wiki/logo.png]])
