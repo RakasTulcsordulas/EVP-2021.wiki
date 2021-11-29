@@ -55,7 +55,11 @@ A követelmények alapján egy mockupon látható a megrendelő elképzelése. <
 <ul>
    <li><a href="https://github.com/RakasTulcsordulas">RakásTúlcsordulás GitHub</a></li>
    <li><a href="https://docs.google.com/document/d/1di8uI8UEztxH7dAJQUhqwGSRbmnLAspvJy_8Stlid9E/edit">Megrendelési jegyzőkönyv</a></li>
-   <li></li>
-   <li></li>
+   <li><a href="https://docs.google.com/presentation/d/1EnTSt9BfDrkwBCFoFeUjZRmij6mEFXaZ/edit#slide=id.p1">Bemutató PPT</a></li>
+   <li><a href="https://drive.google.com/file/d/1-KsExjVB1VPW_fG6Kqj7P36pAkqINDFn/view">Use Case Diagram</a></li>
+   <li><a href="https://drive.google.com/file/d/1jzKugy_xbU_grSCYaU0pJmy7zw5_Z6FD/view">UI Mockup</a></li>
+   <li><a href="https://docs.google.com/document/d/1o6ezy52--X3ziTpvVy_yXtGEoYT0JsRQ8xjCRltsVmo/edit">User Story</a></li>
+   <li><a href="https://github.com/RakasTulcsordulas">RakásTúlcsordulás GitHub</a></li>
+   <li><a href="https://github.com/RakasTulcsordulas">RakásTúlcsordulás GitHub</a></li>
 </ul>
 </div>
