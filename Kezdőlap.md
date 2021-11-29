@@ -3,7 +3,7 @@
 - A projekt leírása. Pl.: Mit csinálhatunk lényegében a projektben. 
 - Képek
 - [formazas](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) 
-- Weboldalról a linkeket meg minden is.
+- Weboldalról a linkeket meg ide is betenni azokat a linkeket, amik a weboldalon vannak.
 
 1. oldal:
 - Kapcsolat diagram
