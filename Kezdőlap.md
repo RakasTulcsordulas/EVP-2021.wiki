@@ -12,8 +12,8 @@
       <li>Stabil és jól átlátható</li>
       <li>Filmek kezelése</li>
       <li>Eladott jegyek és foglalt helyek kezelése</li>
-      <li></li>
-      <li></li>
+      <li>Vásárlói felület</li>
+      <li>Admin felület</li>
       <li></li>
    </ul>
 </div>
