@@ -16,6 +16,7 @@
       <li>Admin felület</li>
    </ul>
 </div>
+<h3>Fejlesztői elképzelés:</h3>
 <div align="center">
   <img width="80%" height="80%" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/UI.jpg">
 </div>
