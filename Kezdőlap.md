@@ -13,10 +13,6 @@
       <li>Filmek kezelése</li>
       <li>Jegyek és ülőhelyek kezelése</li>
       <li>Vásárlói felület</li>
-         <ul>
-            <li></li>
-         </ul>
       <li>Admin felület</li>
-      <li></li>
    </ul>
 </div>
