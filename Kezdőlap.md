@@ -8,10 +8,10 @@
 <h3>Amit a program kínál:</h3>
 <div>
    <ul>
-      <li></li>
-      <li></li>
-      <li></li>
-      <li></li>
+      <li>Egyszerű kezelhetőség</li>
+      <li>Stabil és jól átlátható</li>
+      <li>Filmek kezelése</li>
+      <li>Eladott jegyek és foglalt helyek kezelése</li>
       <li></li>
       <li></li>
       <li></li>
