@@ -3,11 +3,15 @@
   <img src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/logo1.png">
 </div>
 
+<!-- ------------------------------------------------------------------------------------------------------------------------   -->
+
 <h2 align="center">A programról</h2>
 <div>
 <h3>Előszó:</h3>
 Egy <strong>soproni</strong> megrendelő olyan kéréssel fordult hozzánk, hogy a most nyilt <strong>mozijához</strong> egy informatikai infrastruktúrát szeretne készíttetni. Ennek a létesítménynek a <strong>fő célja</strong> az lenne, hogy sopronba is elhozza a legmodernebb filmvetítési technikákat ezáltal a nézőnek a lehető legjobb élményt nyújtsák.</div>
 <div>
+
+<!-- ------------------------------------------------------------------------------------------------------------------------   -->
 
 <h3>Amit a program kínál:</h3>
    <ul>
@@ -20,10 +24,15 @@ Egy <strong>soproni</strong> megrendelő olyan kéréssel fordult hozzánk, hogy
    </ul>
 </div>
 
+<!-- ------------------------------------------------------------------------------------------------------------------------   -->
+
 <h3>Fejlesztői elképzelés:</h3>
 <div align="center">
   <img width="80%" height="80%" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/UI.jpg">
 </div>
+
+<!-- ------------------------------------------------------------------------------------------------------------------------   -->
+
 <div>
 <h3>Leírás:</h3>
 A követelmények alapján egy mockupon látható a megrendelő elképzelése. <strong>Két fő részre</strong> osztható a program UI szempontjából:
@@ -31,4 +40,10 @@ A követelmények alapján egy mockupon látható a megrendelő elképzelése. <
       <li>Sima felhasználók (vásárlók) által látott felület</li>
       <li>Admin felület amit a megrendelő lát csak (belépés köteles)</li>
    </ul>
+<strong>Első felületen</strong> bal oldalt látható a filmek a mai napon, időrendi sorrendben. Azonban a dátum választható a filmek felett található legördülő menü elemekből. A filmre kattintással jobb oldalt megnyílik a terem vizuálisan, ahol a felhasználó kijelölheti a lefoglalni kívánt ülőhelyeket, majd utána egy név megadásával rögzíti azt, ami elmentésre kerül az adatbázisban.
+
+<strong>A második felület</strong> az admin felület ami a belépés után válik láthatóvá (a foglalási felület eltűnik kilépésig). Itt is bal oldalt a filmeket láthatjuk cím alapján, amire kattintva szerkeszteni lehet minden attribútumát, vagy akár törölni is. Bal oldalt alul hozhatunk létre filmet vagy termet.
 </div>
+
+<!-- ------------------------------------------------------------------------------------------------------------------------   -->
+
