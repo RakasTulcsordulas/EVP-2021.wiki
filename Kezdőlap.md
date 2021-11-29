@@ -1,1 +1,1 @@
-asd
+`![CinemAppLogo](https://github.com/RakasTulcsordulas/EVP-2021/blob/main/git_wiki/logo.png)`
