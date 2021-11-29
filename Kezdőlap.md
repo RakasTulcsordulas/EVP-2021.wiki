@@ -9,7 +9,7 @@
 <div>
    <ul>
       <li>Egyszerű kezelhetőség</li>
-      <li>Stabil és jól átlátható</li>
+      <li>Stabil és jól átlátható felületek</li>
       <li>Filmek kezelése</li>
       <li>Jegyek és ülőhelyek kezelése</li>
       <li>Vásárlói felület</li>
