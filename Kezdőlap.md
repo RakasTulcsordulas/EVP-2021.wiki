@@ -1,1 +1,1 @@
-asd
+[CinemAppLogo](C:\Users\Adi\Desktop\GIT WIKI)
