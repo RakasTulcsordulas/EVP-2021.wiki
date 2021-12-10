@@ -29,7 +29,7 @@ Egy <strong>soproni</strong> megrendelő olyan kéréssel fordult hozzánk, hogy
 <h3>Fejlesztői elképzelés:</h3>
 <div align="center">
  <a href="https://drive.google.com/file/d/1jzKugy_xbU_grSCYaU0pJmy7zw5_Z6FD/view" target="_blank">
-  <img width="80%" height="80%" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/UI.jpg">
+  <img width="80%" height="80%" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/UI.jpg" alt="Fejlesztői elképzelés">
  </a>
 </div>
 
