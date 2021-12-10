@@ -25,19 +25,15 @@ Egy <strong>soproni</strong> megrendelő olyan kéréssel fordult hozzánk, hogy
 </div>
 
 <!-- ------------------------------------------------------------------------------------------------------------------------   -->
-<figure>
-   <h3>Fejlesztői elképzelés:</h3>
-   <figcaption>Katt a képre!</figcaption>
-<figure>
+<h3>Fejlesztői elképzelés:</h3>
 <div align="center">
-   
-      
-      <a href="https://zsoltgombocz.web.elte.hu/EVP/UI" target="_blank">
+   <a href="https://zsoltgombocz.web.elte.hu/EVP/UI" target="_blank">
          <img width="80%" height="80%" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/UI.jpg" alt="Fejlesztői elképzelés">
-      </a>
-      
-   
+   </a>  
 </div>
+ 
+      
+
 
 <!-- ------------------------------------------------------------------------------------------------------------------------   -->
 
