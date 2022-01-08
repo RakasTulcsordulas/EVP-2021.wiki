@@ -52,6 +52,18 @@ A követelmények alapján egy mockupon látható a megrendelő elképzelése. <
 </div>
 
 <!-- ------------------------------------------------------------------------------------------------------------------------   -->
+<h3>Készítők:</h3>
+<div>
+   <ul>
+      <li>Gömböcz Zsolt - H4TPX9 </li>
+      <li>Dávid Attila - T1KJUI</li>
+      <li>Balika Kornél Gyula - XZHQ6L</li>
+      <li>Kovács Gergő - DSXAUS</li>
+      <li>Horváth Ádám - JAM5BO</li>
+   </ul>
+</div>
+
+<!-- ------------------------------------------------------------------------------------------------------------------------   -->
 
 <h3>Linkek:</h3>
 <div>
