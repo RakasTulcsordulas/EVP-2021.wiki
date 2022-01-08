@@ -76,6 +76,7 @@ A követelmények alapján egy mockupon látható a megrendelő elképzelése. <
    <li><a href="https://docs.google.com/document/d/1o6ezy52--X3ziTpvVy_yXtGEoYT0JsRQ8xjCRltsVmo/edit">User Story</a></li>
    <li><a href="https://docs.google.com/document/d/1s8aZLjhlIdZWnpkSlG8ZHot3lrOqgP_GVSfPCtMIfyM/edit">GD Szoftverek összehasonlítása</a></li>
    <li><a href="https://app.ganttlab.com/">GanttLab Diagram</a></li>
+   <li><a href="https://zsoltgombocz.web.elte.hu/EVP/javadoc/">JavaDoc</a></li>
    <li><a href="https://github.com/RakasTulcsordulas">RakásTúlcsordulás GitHub</a></li>
    <li><a href="https://github.com/RakasTulcsordulas/EVP-2021/wiki">RakásTúlcsordulás GitHub Wiki</a></li>
 </ul>
