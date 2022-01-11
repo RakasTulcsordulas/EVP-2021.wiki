@@ -37,7 +37,7 @@ Ha estleg olyan napot választunk amikor nincs vetítés azt jelzi a program, va
 <h2>Admin nézet részei</h2>
 <img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_3.png" />
 <ol>
-<li>Filmek kezelése</li>
+<li><a href="https://github.com/RakasTulcsordulas/EVP-2021/wiki/Kezel%C3%A9si-%C3%BAtmutat%C3%B3#filmek-kezel%C3%A9se">Filmek kezelése</a></li>
 <li>Frissítése, itt minden adat újra töltődik az adatbázisból</li>
 <li>Film szerkesztése, létrehozásakor használatos terület</li>
 <li>Foglalás érvényesítése</li>
