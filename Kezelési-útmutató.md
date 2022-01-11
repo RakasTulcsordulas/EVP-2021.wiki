@@ -37,10 +37,72 @@ Ha estleg olyan napot választunk amikor nincs vetítés azt jelzi a program, va
 <h2>Admin nézet részei</h2>
 <img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_3.png" />
 <ol>
-<li><a href="https://github.com/RakasTulcsordulas/EVP-2021/wiki/Kezel%C3%A9si-%C3%BAtmutat%C3%B3#filmek-kezel%C3%A9se">Filmek kezelése</a></li>
+<a href="https://github.com/RakasTulcsordulas/EVP-2021/wiki/Kezel%C3%A9si-%C3%BAtmutat%C3%B3#filmek-kezel%C3%A9se"><li>Filmek kezelése</li></a>
 <li>Frissítése, itt minden adat újra töltődik az adatbázisból</li>
 <li>Film szerkesztése, létrehozásakor használatos terület</li>
-<li>Foglalás érvényesítése</li>
-<li>Termek kezelése</li>
+<a href="https://github.com/RakasTulcsordulas/EVP-2021/wiki/Kezel%C3%A9si-%C3%BAtmutat%C3%B3#foglal%C3%A1s-%C3%A9rv%C3%A9nyes%C3%ADt%C3%A9se"><li>Foglalás érvényesítése</li></a>
+<a href="https://github.com/RakasTulcsordulas/EVP-2021/wiki/Kezel%C3%A9si-%C3%BAtmutat%C3%B3#foglal%C3%A1s-%C3%A9rv%C3%A9nyes%C3%ADt%C3%A9se"><li>Termek kezelése</li></a>
 </ol>
 <h2>Filmek kezelése</h2>
+<h3>Film szerkesztés</h3>
+<img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_4.png" />
+<ol>
+<li>Film kiválasztása után megjeleník a középső részen egy szerkesztő</li>
+<li>A szerksztő</li>
+<li>Mentés gomb, ez azonnal felülírja az adatokat</li>
+<li>Törlés gomb, ez törli a filmet, és a hozzá tartozó vetítést, és ebből kifolyólag a foglalásokat is</li>
+</ol>
+<p align="center"><img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_7.png" /></p>
+<h3>Film létrehozás</h3>
+<img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_6.png" />
+<ol>
+<li>Film létrehozása gomb után megjeleník a középső részen egy szerkesztő</li>
+<li>A szerksztő</li>
+<li>Mentés gomb, ez létrehozza a filmet</li>
+</ol>
+<h3>Műsor megtekintése</h3>
+<img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_8.png" />
+<ol>
+<li>Műsor gomb, ami megnyitja a műsor összegzőt</li>
+<li>Dátum választás</li>
+<li>Adott dátumra, termekre bontva listázza ki a filmeket és hogy mikortol, meddig tartanak</li>
+</ol>
+<h2>Foglalás érvényesítése</h2>
+<img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_9.png" />
+<ol>
+<li>Foglalás token beviteli mező</li>
+<li>Foglalás érvényesítése</li>
+<li>Mai napra törli a lejárt foglalásokat</li>
+</ol>
+Felugró ablakok segítik hogy egyszerűen szolgáltassunk információt a kezelőnek.
+<img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_10.png" />
+<h2>Termek kezelése</h2>
+<img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_11.png" />
+<ol>
+<li>Már létrehozott termek</li>
+<li>Új terem létrehozása gomb</li>
+</ol>
+<h3>Terem létrehozása</h3>
+<p align="center">
+<img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_12.png" /><br />
+Itt minden zöldel jelzett szék egy látható, foglalható szék. Rákattintva átlátszó lesz, azaz ez nem látható a felhasználók számára, itt folyosó van.
+Mentés gombra kattintva a terem elmentésre kerül.
+</p>
+<h3>Terem megtekintése</h3>
+<img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_13.png" />
+<br />
+Itt minden zöldel jelzett szék egy látható, foglalható szék. A léterhozáskor láthatatlanná tett székek itt már nem látszanak, a felhasználók is így látják.
+<ol>
+<li>Műsor beállítása gomb, egy külön ablakban jelenik meg</li>
+<li>Terem törlése</li>
+</ol>
+<p align="center">
+Törléskor figyelmeztet a renszer hogy ez hatással lehet más adatokra is.
+<br />
+<img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_14.png" />
+</p>
+<h3>Műsor beállítás</h3>
+<img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_15.png" />
+<br />
+Magától értetődő módon végigmegyünk a varázslón, majd a végén egy összegzés után műsorra tűzés be is iktatható.
+
