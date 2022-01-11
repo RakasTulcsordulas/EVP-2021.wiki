@@ -15,6 +15,7 @@ Igenre kattintva véglegesíthetjük a foglalást, majd egy random generált sz�
 <img src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/reserve_4.png" />
 
 <p align="center">
-Ha estleg olyan napot választunk amikor nincs vetítés azt jelzi a program, vagy visszamenő dátumnál a gomb nem is használható
+Ha estleg olyan napot választunk amikor nincs vetítés azt jelzi a program, vagy visszamenő dátumnál a gomb nem is használható.
+<br />
 <img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/reserve_5.png" /><img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/reserve_6.png" />
 </p>
