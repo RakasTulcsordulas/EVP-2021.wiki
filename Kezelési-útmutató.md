@@ -29,7 +29,18 @@ Ha estleg olyan napot választunk amikor nincs vetítés azt jelzi a program, va
 <li>Dolgozó neve</li>
 <li>Dolgozó jelszava</li>
 <li>Belépés gombra kattintva megtörténik a hitelesítés</li>
+</ol>
 <p align="center">
 <img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_2.png" />
 </p>
 <p align="center">Ha a dolgozó rossz nevet vagy jelszavat adott meg, <br />akkor ezt jelzi is a program.</p>
+<h2>Admin nézet részei</h2>
+<img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_3.png" />
+<ol>
+<li>Filmek kezelése</li>
+<li>Frissítése, itt minden adat újra töltődik az adatbázisból</li>
+<li>Film szerkesztése, létrehozásakor használatos terület</li>
+<li>Foglalás érvényesítése</li>
+<li>Termek kezelése</li>
+</ol>
+<h2>Filmek kezelése</h2>
