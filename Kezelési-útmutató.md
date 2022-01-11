@@ -19,3 +19,17 @@ Ha estleg olyan napot választunk amikor nincs vetítés azt jelzi a program, va
 <br />
 <img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/reserve_5.png" /><img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/reserve_6.png" />
 </p>
+<hr />
+<h1 align="center">Adminisztrátori útmutató</h1>
+<h2>Bejelentkezés</h2>
+<img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_1.png" />
+<ol>
+<li>Admin gombra kattintva előjön a bejelentkezéshez szükséges ablak</li>
+<li>Bejelentkezéshez szükséges ablak</li>
+<li>Dolgozó neve</li>
+<li>Dolgozó jelszava</li>
+<li>Belépés gombra kattintva megtörténik a hitelesítés</li>
+<p align="center">
+<img align="center" src="https://github.com/RakasTulcsordulas/EVP-2021/blob/git_wiki/git_wiki/admin_2.png" />
+</p>
+<p align="center">Ha a dolgozó rossz nevet vagy jelszavat adott meg, <br />akkor ezt jelzi is a program.</p>
